@@ -3,13 +3,21 @@ Der Schreiberling hat einen Text geschrieben oder will einen Text schreiben, hat
 
 # "Work-Flow"
 Nach der Anmeldung natürlich ...
+
 1. Projekt ("Werk") anlegen
+
 2. Teilwerke (Kapitel/Abschnitte/Parts) hochladen
+
 3. Betaleser suchen
+
 4. Betaleser finden
+
 5. Teilwerke dem Betaleser zugänglich machen
+
 6. Auf Rückmeldung warten
+
 7. Rückmeldung bekommen
+
 8. Glücklich sein. Also, hoffentlich. Nicht, dass 5 bis 7 sich nicht mehrfach wiederholen könnten.
 
 # Das Schreib-Projekt "Werk"
