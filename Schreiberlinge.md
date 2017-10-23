@@ -21,17 +21,21 @@ Nach der Anmeldung natürlich ...
 8. Glücklich sein. Also, hoffentlich. Nicht, dass 5 bis 7 sich nicht mehrfach wiederholen könnten.
 
 # Das Schreib-Projekt "Werk"
-tbc.
+Ein Schreibprojekt definiert sich aus verschiedenen Attributen. Zuerst einmal bezeichnet es nicht mehr, als einen geschriebenen Text, der zur Korrektur gestellt werden soll, gestellt wurde oder gestellt worden ist. Jedoch unterscheiden sich die Projekte.
+
+## Projektspezifisches
+
+** Veröffentlichungsart**  - Manche Texte sollen ins Internet gestellt werden, für andere ist eine Veröffentlichung im Selfpublishing oder gar Verlagen geplant. Ansonsten gäb es auch noch Fach- oder Hausarbeiten, die zur Korrektur eingereicht werden. Darin unterscheidete sich der Schwerpunkt der Korrektur.
+
+**Geplante Länge** - Der Punkt ist wichtig, um künftigen Betalesern einen Überblick zu geben, welche Arbeit sie erwartet. 
+
+**Aktuelle Länge** - Daraus und der geplanten Länge ergibt sich der Fortschritt des Projekts.
+
+**Status** - Projekte können "In Planung", "In Arbeit", "Pausiert" oder "Beendet" sein. Je nachdem, in welcher Phase des Schreibens der Autor sich befindet.
 
 ## Textspezifisches
-**Genre** - Ganz wichtig. Das Genre des Textes.
+**Genre** - Ganz wichtig. Das Genre des Textes. Drama, Tragödie, Komödie, Action/Abenteuer, Sachbuch etc.
 
-**Text-Art**
+**Text-Art** - Neben dem Genre gibt es noch die Textart, die einen Text definiert. Zum Beispiel Roman, Kurzgeschichte, Drehbuch, Gedicht etc.
 
-**Geplante Länge**
-
-**Aktuelle Länge**
-
-**Status**
-
-tbc.
+**Rating** - Ähnlich der FSK bei Film und Fernseh, gibt es bei geschriebenen Texten das Rating, eine Altersempfehlung für die Leser. Mögliche Ratings sind: "Ab 6","Ab 12","Ab 16","Ab 18","18+"
